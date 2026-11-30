@@ -16,6 +16,7 @@ MSE policy는 state를 입력으로 받아 MLP를 통해 Action Chunk를 예측�
 
 ### Flow matching policy
 Flow matching policy는 state와 Noise가 섞인 action과 시간 t를 입력으로 받아서 Neural Network가 Vector field를 예측함
+
 이 Vector field를 이용해 Noise에서 Action Chunk를 생성하는 방식
 
 ## Results

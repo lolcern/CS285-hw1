@@ -9,7 +9,7 @@
 Push T 환경은 T자형 블록을 정해진 위치와 자세로 밀어 넣는 과제
 
 ## Methods
-MSE와 Flow matching 정책을 사용했습니다.
+MSE와 Flow matching 정책을 사용
 
 ### MSE policy
 MSE policy는 state를 입력으로 받아 MLP를 통해 Action Chunk를 예측하는 방식

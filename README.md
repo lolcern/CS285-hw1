@@ -20,4 +20,5 @@ Flow matching policy는 state와 Noise가 섞인 action과 시간 t를 입력으
 
 ## Results
 MSE policy : https://forge.coreweave.com/wandb/lolcernje-yonsei-university/hw1-imitation/runs/mqyjy087?nw=nwuserlolcernje
+
 Flow matching policy : https://forge.coreweave.com/wandb/lolcernje-yonsei-university/hw1-imitation/runs/ckhr1km4?nw=nwuserlolcernje
